@@ -35,11 +35,12 @@ section { scroll-margin-top: 1rem; }
 <main>
   <section id="vi" aria-labelledby="privacy-vi">
     <h2 id="privacy-vi">Tiếng Việt</h2>
-    <p>Có hiệu lực từ <time datetime="2026-12-22">22/12/2026</time>. Lịch Âm 365 do May Studio phát hành trên Android và iOS.</p>
+    <p>Có hiệu lực từ <time datetime="2026-12-22">22/12/2026</time>. Lịch Âm 365 do May Studio phát hành trên Android và iOS. Cập nhật ngày <time datetime="2026-12-23">23/12/2026</time>.</p>
     <h3>Sự kiện, cài đặt và tiện ích</h3>
-    <p>Tên và ghi chú sự kiện, ngày giờ, quy tắc lặp, tùy chọn nhắc và giao diện được lưu trên thiết bị. Ứng dụng chia sẻ với tiện ích trên cùng thiết bị những thông tin cần để hiển thị, gồm ngày lịch và tên sự kiện. Thông báo do thiết bị lên lịch và có thể hiển thị tên sự kiện. Ứng dụng không yêu cầu tài khoản, không gửi nội dung sự kiện đến nguồn lịch và không dùng SDK quảng cáo hay phân tích.</p>
-    <h3>Kết nối nguồn lịch</h3>
-    <p>Để hiển thị thông tin ngày bổ sung, ứng dụng gửi yêu cầu HTTPS trực tiếp đến <a href="https://www.xemlicham.com/">xemlicham.com</a>. Đường dẫn yêu cầu chứa ngày lịch được tra cứu. Ứng dụng cũng có thể tải trước một số ngày gần hiện tại cho tiện ích. Máy chủ nguồn nhận địa chỉ IP và thông tin kết nối thông thường khi xử lý yêu cầu. Xem <a href="https://www.xemlicham.com/privacy-policy">chính sách quyền riêng tư của nguồn</a>. Ứng dụng lưu dữ liệu lịch đã tải trên thiết bị để có thể xem lại khi ngoại tuyến.</p>
+    <p>Tên và ghi chú sự kiện, ngày giờ, quy tắc lặp, tùy chọn nhắc và giao diện được lưu trên thiết bị. Ứng dụng chia sẻ với tiện ích trên cùng thiết bị những thông tin cần để hiển thị, gồm ngày lịch và tên sự kiện. Thông báo do thiết bị lên lịch và có thể hiển thị tên sự kiện. Ứng dụng không yêu cầu tài khoản, không gửi nội dung sự kiện tới API lịch ngày và không dùng SDK quảng cáo hay phân tích.</p>
+    <h3>Tra cứu lịch qua Cloudflare</h3>
+    <p>Để hiển thị thông tin ngày bổ sung, ứng dụng gửi yêu cầu HTTPS tới API do May Studio vận hành trên Cloudflare Workers tại <code>lich-am-api.duongtricn2c.workers.dev</code>. Đường dẫn chứa ngày dương lịch được tra cứu. Ứng dụng cũng có thể gửi yêu cầu cho một số ngày sắp tới để cập nhật tiện ích. Cloudflare nhận IP và thông tin kết nối khi xử lý yêu cầu. Xem <a href="https://www.cloudflare.com/privacypolicy/">chính sách quyền riêng tư của Cloudflare</a>.</p>
+    <p>API trả dữ liệu đã lưu đệm hoặc gửi yêu cầu riêng tới nhà cung cấp dữ liệu lịch bên thứ ba. Yêu cầu đó chứa ngày cần tra. Mã API không sao chép header từ thiết bị. Ứng dụng lưu dữ liệu lịch đã tải trên thiết bị để xem lại khi ngoại tuyến. Khi bạn bấm liên kết ghi nguồn, trình duyệt mở trang của nhà cung cấp và chính sách của trang đó sẽ áp dụng.</p>
     <h3>Quản lý dữ liệu</h3>
     <p>Bạn có thể xóa từng sự kiện trong mục Sự kiện. Để xóa dữ liệu lưu trên thiết bị, dùng chức năng xóa dữ liệu ứng dụng trên Android hoặc xóa ứng dụng khỏi thiết bị. Dữ liệu ứng dụng có thể được hệ điều hành đưa vào bản sao lưu tùy theo cài đặt của bạn. Quản lý bản sao lưu và tùy chọn khôi phục trong cài đặt tài khoản của hệ điều hành. Bạn có thể tắt thông báo hoặc gỡ tiện ích bất cứ lúc nào.</p>
     <h3>Liên hệ</h3>
@@ -47,11 +48,12 @@ section { scroll-margin-top: 1rem; }
   </section>
   <section id="en" lang="en" aria-labelledby="privacy-en">
     <h2 id="privacy-en">English</h2>
-    <p>Effective <time datetime="2026-12-22">December 22, 2026</time>. Lịch Âm 365 is published by May Studio for Android and iOS.</p>
+    <p>Effective <time datetime="2026-12-22">December 22, 2026</time>. Lịch Âm 365 is published by May Studio for Android and iOS. Last updated <time datetime="2026-12-23">December 23, 2026</time>.</p>
     <h3>Events, preferences and widgets</h3>
-    <p>Event names and notes, dates and times, recurrence, reminder choices and appearance are stored on your device. The app shares the information needed by the widget on the same device, including calendar dates and event names. Notifications are scheduled on the device and may display an event name. The app requires no account, sends no event content to the almanac source, and uses no advertising or analytics SDKs.</p>
-    <h3>Almanac requests</h3>
-    <p>To display additional day information, the app sends HTTPS requests directly to <a href="https://www.xemlicham.com/">xemlicham.com</a>. The request path includes the calendar date being looked up. The app may also load dates near today for the widget. The source receives the IP address and routine connection information when processing a request. See the <a href="https://www.xemlicham.com/privacy-policy">source’s privacy policy</a>. The app stores downloaded almanac data on the device for offline access.</p>
+    <p>Event names and notes, dates and times, recurrence, reminder choices and appearance are stored on your device. The app shares the information needed by the widget on the same device, including calendar dates and event names. Notifications are scheduled on the device and may display an event name. The app requires no account, sends no event content to the almanac API, and uses no advertising or analytics SDKs.</p>
+    <h3>Almanac requests through Cloudflare</h3>
+    <p>To display additional day information, the app sends HTTPS requests to the API operated by May Studio on Cloudflare Workers at <code>lich-am-api.duongtricn2c.workers.dev</code>. The request path includes the solar calendar date being looked up. The app may also request upcoming dates to update the widget. Cloudflare receives the IP address and connection information when it handles the request. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</p>
+    <p>The API returns cached data or sends a separate request to a third-party almanac provider. That request contains the calendar date. The API code does not copy headers from your device. The app stores downloaded almanac data on your device for offline access. If you tap the attribution link, your browser opens the provider’s website and that site’s privacy policy applies.</p>
     <h3>Manage your data</h3>
     <p>Delete individual events from Events. To remove on-device app data, use Android’s clear app data option or delete the app from the device. Depending on your settings, the operating system may include app data in device backups. Manage backups and restoration in your operating system account settings. You can turn off notifications or remove widgets at any time.</p>
     <h3>Contact</h3>
